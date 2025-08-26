@@ -1,30 +1,47 @@
-# Olá, sou Juan! 🌐📊🤖
+# Juan Bispo | Desenvolvedor de Software (Backend & IA) 🚀
 
-Bem-vindos ao meu GitHub! Aqui compartilho projetos que refletem minha paixão por dados, tecnologia e inovação.
+Desenvolvedor de Software especializado em criar soluções de backend robustas, sistemas de automação inteligentes e integrações complexas. Minha paixão é construir sistemas que não apenas funcionam, mas que são pensados para crescer, com arquiteturas modulares, desacopladas e resilientes.
 
-## ⚡ Sobre Mim
-Sou aspirante a Cientista de Dados com experiência em:
-- **Análise e visualização de dados** com **Python**, **Power BI** e **Metabase**;
-- **Modelagem preditiva** e **machine learning** com **scikit-learn** e **statsmodels**;
-- **Segmentação RFM e clusterização de clientes**;
-- **CRISP-DM**, **Pipeline de dados** e **API Deploy**.
+### Minha Jornada: Da Ciência de Dados ao Desenvolvimento
 
-Concluí projetos que incluem previsão de custos industriais, análise RFM e clusterização em e-commerce, Pesquisa de Satisfação e Relatório em Power BI.
-Além de Cases com variados objetivos e métodos para regressão, classificação e clusterização em Machine Learning.
+Iniciei minha jornada em tecnologia na área de **Ciência de Dados**, onde desenvolvi uma base sólida em **análise estatística, modelagem preditiva e segmentação de clientes (RFM)**. Essa experiência me proporcionou uma compreensão profunda do ciclo de vida dos dados e de como extrair valor estratégico deles.
 
-## 🚀 Projetos
+No entanto, a paixão por não apenas analisar, mas **construir as ferramentas e os sistemas** que coletam, processam e atuam sobre essas informações em tempo real, me levou ao Desenvolvimento de Software. Hoje, essa visão de "ponta a ponta" é meu maior diferencial. Ela me permite criar soluções de backend que não são apenas tecnicamente sólidas, mas que já nascem com um profundo entendimento do dado que manipulam e do impacto que precisam gerar no negócio.
 
-### ✨ **1. Segmentação e Clusterização de Clientes**
-Análise RFM para entender padrões de clientes em e-commerce. Mais detalhes [aqui](https://github.com/ju-sants/Projetos-Python/blob/540ddaa831a0efe6df04bc0a6f0da7277e003c96/Projeto_Clusteriza%C3%A7%C3%A3o_de_an%C3%A1lise_RFM_Juan_Bispo.ipynb).
+## 💡 Habilidades Principais
 
-### ✨ **2. Previsão de Custos Industriais**
-Entendimento, mineração, preparação e modelagem de dados para predição de dias de atraso na produção industrial. Saiba mais [aqui](https://github.com/ju-sants/Projetos-Python/blob/275466ae9c1bec7cdd14a50091cc24d3f02482e3/Modelo_preditivo_e_Integra%C3%A7%C3%A3o_Web.ipynb).
+Minha experiência se concentra em construir a espinha dorsal de aplicações inteligentes. Em vez de focar apenas nos sistemas, estas são as competências que aplico para tirá-los do papel:
 
-## 🎨 Ferramentas e Tecnologias
-- **Linguagens**: Python, SQL
-- **Bibliotecas**: pandas, scikit-learn, statsmodels
-- **Visualização**: Power BI, MatplotLib, Seaborn
-- **Ecossistema**: Microsoft Fabric, Synapse
+### Arquitetura de Backend & Sistemas
+-   **Desenvolvimento de Sistemas Modulares:** Habilidade em projetar arquiteturas "plug-and-play" que permitem a adição de novas funcionalidades (como protocolos ou agentes) com o mínimo de atrito, garantindo escalabilidade e manutenibilidade.
+-   **Processamento Assíncrono:** Uso de **Celery** e **Redis** para orquestrar tarefas complexas em background, garantindo que as aplicações permaneçam responsivas e capazes de lidar com operações pesadas (como processamento de IA e APIs externas).
+-   **Gerenciamento de Estado Avançado:** Utilização do **Redis** não apenas como cache, mas como um banco de dados de estado em tempo real para gerenciar sessões de dispositivos, estados de conversas e filas persistentes, garantindo a continuidade e a inteligência das operações.
+-   **Desenvolvimento de APIs RESTful:** Criação de endpoints claros e funcionais com **Flask** para gerenciamento, consulta e interação com os sistemas.
 
-## 🙏 Vamos Colaborar?
-Estou sempre aberto a trocar ideias e criar soluções. Conecte-se no [LinkedIn](https://linkedin.com/in/juan-bispo-data-scyentist).
+### Integração de IA & Automação Conversacional
+-   **Arquitetura Multiagentes (CrewAI):** Orquestração de múltiplos agentes de IA com papéis especializados (analistas, planejadores, comunicadores) para resolver problemas complexos e gerenciar diálogos de forma estratégica e contextual.
+-   **Retrieval-Augmented Generation (RAG):** Capacidade de enriquecer as respostas de LLMs com uma base de conhecimento externa, garantindo precisão, reduzindo alucinações e alinhando a comunicação com os dados do negócio.
+-   **Engenharia de Prompts:** Elaboração de prompts programáticos e dinâmicos que guiam o raciocínio dos modelos de linguagem para executar tarefas em múltiplas etapas.
+-   **Processamento de Mídia:** Implementação de funcionalidades para transcrever áudio, descrever imagens e sintetizar voz, criando experiências de usuário mais ricas e acessíveis.
+
+### Processamento e Comunicação de Dados
+-   **Comunicação de Baixo Nível (Sockets TCP):** Experiência prática na construção de listeners TCP para receber pacotes de dados brutos de centenas de dispositivos simultaneamente.
+-   **Tradução e Mapeamento de Protocolos:** Habilidade em criar "tradutores universais" que convertem múltiplos protocolos de entrada (como GT06, JT808) em um formato de dados padronizado, desacoplando a lógica de entrada e saída.
+-   **Parsing de Dados Estruturados e Binários:** Capacidade de analisar e extrair informações de diversos formatos, como **XML**, e decodificar payloads em **hexadecimal** para obter dados úteis.
+
+## 🚀 Projetos em Destaque
+
+### 1. Hub de Automação Conversacional com IA Multiagente
+Um sistema de backend que conecta um CRM a um ecossistema de IA via WhatsApp, usando uma tripulação de agentes (CrewAI) para gerenciar conversas de vendas e suporte.
+-   **Habilidades Demonstradas:** Arquitetura multiagente, processamento assíncrono com Celery, RAG, e gerenciamento de estado complexo.
+-   **[🔗 Ver Repositório](https://github.com/ju-sants/crm-multiagent-ai-integration)**
+
+### 2. Gateway Tradutor de Protocolos para Telemetria
+Um servidor de alto desempenho que atua como uma ponte universal entre centenas de modelos de rastreadores veiculares e uma plataforma central, resolvendo o desafio da fragmentação de protocolos.
+-   **Habilidades Demonstradas:** Arquitetura modular "plug-and-play", comunicação TCP de baixo nível, state management com Redis para gerar eventos com inteligência agregada e design de um sistema de tradução universal.
+-   **[🔗 Ver Repositório](https://github.com/ju-sants/communication-protocol-translator)**
+
+### 3. Proxy de Processamento para Rastreamento Satelital
+Uma aplicação Flask que funciona como um proxy para receber, decodificar e processar mensagens XML/Hex de rastreadores de satélite, encaminhando os dados para um servidor principal.
+-   **Habilidades Demonstradas:** Criação de um serviço proxy com Flask, parsing de dados (XML, Hex) e comunicação via sockets.
+-   **[🔗 Ver Repositório](https://github.com/ju-sants/satellite-tracker-proxy)**
