@@ -3,7 +3,7 @@
 
 **Backend Software Engineer | Systems Architect | Distributed Systems**
 
-Engenheiro de Software com foco em sistemas de alta disponibilidade, arquiteturas orientadas a eventos e integração profunda entre hardware e software. Especialista em construir soluções escaláveis que demandam gerenciamento de estado complexo, concorrência e abstração de protocolos.
+Desenvolvedor de Software com foco em sistemas de alta disponibilidade, arquiteturas orientadas a eventos e integração profunda entre hardware e software. Especialista em construir soluções escaláveis que demandam gerenciamento de estado complexo, concorrência e abstração de protocolos.
 
 ---
 
